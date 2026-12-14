@@ -1,0 +1,10 @@
+project_id = "custom-checkout-plat"
+
+[functions.save-payment-settings]
+verify_jwt = false
+
+[functions.create-pix]
+verify_jwt = true
+
+[functions.nexus-webhook]
+verify_jwt = false

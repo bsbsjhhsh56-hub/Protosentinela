@@ -1,0 +1,17 @@
+{
+  "projectId": "73633661",
+  "functions": {
+    "create-pix": {
+      "hasChanged": false,
+      "hash": "ba6e50eaa054a7d6bd286ad8fb9c908aa7aa8c5a1e8ece1e533d5f71be277b11"
+    },
+    "nexus-webhook": {
+      "hasChanged": false,
+      "hash": "e8d62293af6c76aad54d4bc7f9d9321f59c920068908a943b24fcac871360d40"
+    },
+    "save-payment-settings": {
+      "hasChanged": false,
+      "hash": "55248a0b03a184300d7b59cdb52386e9281564ecd0dd558219eda36cdcdb69af"
+    }
+  }
+}
